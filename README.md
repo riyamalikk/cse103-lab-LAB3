@@ -1,2 +1,5 @@
-# cse103-lab-LAB3
-Lab work for lab 3
+# My First Repository
+
+## Description
+CSE103 lab repository — LAB 3.
+Updated README through GitHub.
